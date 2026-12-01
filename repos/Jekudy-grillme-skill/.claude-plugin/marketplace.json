@@ -1,0 +1,14 @@
+{
+  "name": "grillme-marketplace",
+  "description": "Marketplace for grillme — Socratic interview skill",
+  "owner": {
+    "name": "Jekudy"
+  },
+  "plugins": [
+    {
+      "name": "grillme",
+      "source": "./",
+      "description": "Socratic deep interview skill — structured questioning waves to extract full picture on any topic"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "perArm": {
+    "argumentation-framework": {
+      "n": 18,
+      "composite": 7.456,
+      "sd": 0.92,
+      "rigor": 7.89,
+      "calibration": 7.06,
+      "bias_awareness": 6.61,
+      "depth": 7.61,
+      "usefulness": 8.11
+    },
+    "balanced": {
+      "n": 18,
+      "composite": 7.978,
+      "sd": 0.71,
+      "rigor": 8.28,
+      "calibration": 8.56,
+      "bias_awareness": 6.61,
+      "depth": 8,
+      "usefulness": 8.44
+    },
+    "baseline": {
+      "n": 18,
+      "composite": 7.822,
+      "sd": 0.62,
+      "rigor": 8.28,
+      "calibration": 7.44,
+      "bias_awareness": 7.06,
+      "depth": 8.06,
+      "usefulness": 8.28
+    },
+    "cc-thinking": {
+      "n": 18,
+      "composite": 7.667,
+      "sd": 0.81,
+      "rigor": 8,
+      "calibration": 7.33,
+      "bias_awareness": 6.94,
+      "depth": 8.17,
+      "usefulness": 7.89
+    },
+    "conducty-dialectic": {
+      "n": 18,
+      "composite": 6.911,
+      "sd": 0.78,
+      "rigor": 7.11,
+      "calibration": 6.11,
+      "bias_awareness": 6.61,
+      "depth": 8,
+      "usefulness": 6.72
+    },
+    "cyperx84-mm": {
+      "n": 18,
+      "composite": 7.767,
+      "sd": 0.31,
+      "rigor": 8,
+      "calibration": 7.39,
+      "bias_awareness": 7.06,
+      "depth": 8,
+      "usefulness": 8.39
+    },
+    "devils-advocate": {
+      "n": 18,
+      "composite": 7.933,
+      "sd": 0.31,
+      "rigor": 8.22,
+      "calibration": 8.44,
+      "bias_awareness": 7.39,
+      "depth": 7.56,
+      "usefulness": 8.06
+    },
+    "expert-persona": {
+      "n": 18,
+      "composite": 7.9,
+      "sd": 0.61,
+      "rigor": 8.22,
+      "calibration": 8.17,
+      "bias_awareness": 6.61,
+      "depth": 8.22,
+      "usefulness": 8.28
+    },
+    "first-principles": {
+      "n": 18,
+      "composite": 7.256,
+      "sd": 0.66,
+      "rigor": 8.17,
+      "calibration": 6.44,
+      "bias_awareness": 6.28,
+      "depth": 7.72,
+      "usefulness": 7.67
+    },
+    "gsd-critical-thinking": {
+      "n": 18,
+      "composite": 7.867,
+      "sd": 0.53,
+      "rigor": 8.39,
+      "calibration": 7.78,
+      "bias_awareness": 7.22,
+      "depth": 7.78,
+      "usefulness": 8.17
+    },
+    "kdense-sci-critical": {
+      "n": 18,
+      "composite": 8.133,
+      "sd": 0.47,
+      "rigor": 8.89,
+      "calibration": 7.78,
+      "bias_awareness": 7.72,
+      "depth": 8.22,
+      "usefulness": 8.06
+    },
+    "ours": {
+      "n": 18,
+      "composite": 8.033,
+      "sd": 0.41,
+      "rigor": 8.28,
+      "calibration": 7.78,
+      "bias_awareness": 7.61,
+      "depth": 8.28,
+      "usefulness": 8.22
+    },
+    "plain-cot": {
+      "n": 18,
+      "composite": 8,
+      "sd": 0.49,
+      "rigor": 8.44,
+      "calibration": 7.67,
+      "bias_awareness": 7.28,
+      "depth": 8.17,
+      "usefulness": 8.44
+    },
+    "self-critique": {
+      "n": 18,
+      "composite": 8.1,
+      "sd": 0.5,
+      "rigor": 8.33,
+      "calibration": 8,
+      "bias_awareness": 7.83,
+      "depth": 8.22,
+      "usefulness": 8.11
+    },
+    "sequential-thinking": {
+      "n": 18,
+      "composite": 7.811,
+      "sd": 0.32,
+      "rigor": 8.39,
+      "calibration": 7.56,
+      "bias_awareness": 6.39,
+      "depth": 8.39,
+      "usefulness": 8.33
+    },
+    "skills-for-humanity": {
+      "n": 18,
+      "composite": 7.344,
+      "sd": 0.71,
+      "rigor": 7.72,
+      "calibration": 6.94,
+      "bias_awareness": 6.56,
+      "depth": 7.61,
+      "usefulness": 7.89
+    },
+    "socratic-debate": {
+      "n": 18,
+      "composite": 7.633,
+      "sd": 0.67,
+      "rigor": 7.83,
+      "calibration": 7.89,
+      "bias_awareness": 6.56,
+      "depth": 7.67,
+      "usefulness": 8.22
+    },
+    "systems-thinking": {
+      "n": 18,
+      "composite": 7.156,
+      "sd": 0.52,
+      "rigor": 7.56,
+      "calibration": 6.28,
+      "bias_awareness": 6.56,
+      "depth": 8.28,
+      "usefulness": 7.11
+    },
+    "thinking-partner": {
+      "n": 18,
+      "composite": 7.756,
+      "sd": 0.76,
+      "rigor": 7.78,
+      "calibration": 7.33,
+      "bias_awareness": 7.72,
+      "depth": 7.94,
+      "usefulness": 8
+    }
+  },
+  "dims": [
+    "rigor",
+    "calibration",
+    "bias_awareness",
+    "depth",
+    "usefulness"
+  ],
+  "n_passes": 18
+}
